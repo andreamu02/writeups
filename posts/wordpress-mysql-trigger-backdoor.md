@@ -8,8 +8,6 @@ summary: >
   the persistence lived one layer below the application, in a malicious MySQL trigger.
 ---
 
-# When the backdoor lives in the database
-
 ## TL;DR
 
 I took over maintenance of a long-neglected WordPress site that had been turned into

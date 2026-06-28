@@ -1,0 +1,16 @@
+name: Notify site to rebuild
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger portfolio rebuild
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.SITE_DEPLOY_PAT }}
+          repository: andreamu02/andreamu02.github.io
+          event-type: writeups-updated
